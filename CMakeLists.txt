@@ -9,7 +9,8 @@ find_package(OpenCV REQUIRED)
 
 add_executable(opencv_server
     src/main.cpp
-    src/httpServer.cpp
+    src/httpServer/httpServer.cpp
+    src/detector/detector.cpp
 )
 
 target_include_directories(opencv_server PRIVATE
